@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>MotoRuta — Catálogo de Motos Seleccionadas</title>
+    <meta
+      name="description"
+      content="Explora nuestro catálogo de motos nuevas y usadas con fichas técnicas completas, galerías fotográficas y contacto directo por WhatsApp."
+    />
+    <meta property="og:title" content="MotoRuta — Catálogo de Motos Seleccionadas" />
+    <meta
+      property="og:description"
+      content="Explora nuestro catálogo de motos nuevas y usadas con fichas técnicas completas, galerías fotográficas y contacto directo por WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="MotoRuta" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MotoRuta — Catálogo de Motos Seleccionadas" />
+    <meta
+      name="twitter:description"
+      content="Explora nuestro catálogo de motos nuevas y usadas con fichas técnicas completas, galerías fotográficas y contacto directo por WhatsApp."
+    />
+    <meta name="theme-color" content="#0d0e10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json" id="ld-json-org">
+      {
+        "@context": "https://schema.org",
+        "@type": "MotorcycleDealer",
+        "name": "MotoRuta",
+        "description": "Catálogo de motocicletas nuevas y usadas con atención directa por WhatsApp."
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('motoruta_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased selection:bg-orange-500/30 selection:text-orange-950 dark:selection:text-orange-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

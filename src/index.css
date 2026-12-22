@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --c-canvas: #f5f6f8;
+  --c-surface: #ffffff;
+  --c-surface-alt: #eef0f3;
+  --c-surface-hover: #f1f3f6;
+  --c-surface-elevated: #e8ebf0;
+  --c-line: #dde1e8;
+  --c-line-strong: #c8ced8;
+  --c-ink: #111318;
+  --c-ink-secondary: #4b5563;
+  --c-ink-muted: #6b7280;
+  --c-footer: #eceef2;
+  --c-input: #f8f9fb;
+}
+
+.dark {
+  color-scheme: dark;
+  --c-canvas: #0d0e10;
+  --c-surface: #14161a;
+  --c-surface-alt: #101215;
+  --c-surface-hover: #1a1d23;
+  --c-surface-elevated: #1e2128;
+  --c-line: #24272f;
+  --c-line-strong: #323743;
+  --c-ink: #f4f4f5;
+  --c-ink-secondary: #a1a1aa;
+  --c-ink-muted: #71717a;
+  --c-footer: #0b0c0e;
+  --c-input: #0d0e10;
+}
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-surface-alt: var(--c-surface-alt);
+  --color-surface-hover: var(--c-surface-hover);
+  --color-surface-elevated: var(--c-surface-elevated);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-ink: var(--c-ink);
+  --color-ink-secondary: var(--c-ink-secondary);
+  --color-ink-muted: var(--c-ink-muted);
+  --color-footer: var(--c-footer);
+  --color-input: var(--c-input);
+
+  --color-brand: #ea580c;
+  --color-brand-hover: #f97316;
+  --color-whatsapp: #16a34a;
+  --color-whatsapp-hover: #22c55e;
+}
+
+@layer base {
+  html {
+    background-color: var(--c-canvas);
+    color: var(--c-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--c-canvas);
+    color: var(--c-ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    outline-color: #f97316;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

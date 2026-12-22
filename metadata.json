@@ -1,0 +1,6 @@
+{
+  "name": "MotoRuta — Catálogo de Motos",
+  "description": "Catálogo web moderno y responsive de motocicletas disponibles para la venta con filtros combinables, galería fotográfica y contacto directo por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
